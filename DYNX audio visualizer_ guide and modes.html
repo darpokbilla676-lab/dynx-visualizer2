@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!-- saved from url=(0087)https://agent-6b2baaaf6ae3a-%2Dwhimsical-gingersnap-fd3851.netlify.app/dashboard/#start -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DYNX audio visualizer: guide and modes</title>
+<meta name="description" content="See all 25 modes of the DYNX audio visualizer, learn what every control does, and find DYNX on Instagram and YouTube.">
+<meta name="theme-color" content="#17181a">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link rel="stylesheet" href="./DYNX audio visualizer_ guide and modes_files/css2">
+<link rel="stylesheet" href="./DYNX audio visualizer_ guide and modes_files/style.css">
+</head>
+<body>
+<a class="skip" href="https://agent-6b2baaaf6ae3a--whimsical-gingersnap-fd3851.netlify.app/dashboard/#modes">Skip to modes</a>
+
+<header class="top">
+  <a class="mark" href="https://agent-6b2baaaf6ae3a--whimsical-gingersnap-fd3851.netlify.app/dashboard/#start" aria-label="DYNX, top of page">DYNX</a>
+  <nav aria-label="Sections">
+    <a href="https://agent-6b2baaaf6ae3a--whimsical-gingersnap-fd3851.netlify.app/dashboard/#modes">Modes</a>
+    <a href="https://agent-6b2baaaf6ae3a--whimsical-gingersnap-fd3851.netlify.app/dashboard/#steps">How to use</a>
+    <a href="https://agent-6b2baaaf6ae3a--whimsical-gingersnap-fd3851.netlify.app/dashboard/#settings">Settings</a>
+    <a href="https://agent-6b2baaaf6ae3a--whimsical-gingersnap-fd3851.netlify.app/dashboard/#keys">Shortcuts</a>
+    <a href="https://agent-6b2baaaf6ae3a--whimsical-gingersnap-fd3851.netlify.app/dashboard/#dynx">About</a>
+  </nav>
+  <a class="btn" href="https://agent-6b2baaaf6ae3a--whimsical-gingersnap-fd3851.netlify.app/">Open visualizer</a>
+</header>
+
+<main>
+  <section class="intro" id="start">
+    <h1>DYNX audio visualizer</h1>
+    <div class="intro-text">
+      <p>Play a song or turn on your mic, and the screen moves with it. There are 25 modes to pick from, and you can record any of them as a video.</p>
+      <p class="dim">Your audio stays on your device. Nothing is uploaded.</p>
+    </div>
+  </section>
+
+  <section class="suite" id="modes" aria-labelledby="modes-h">
+    <h2 class="vh" id="modes-h">Modes</h2>
+
+    <div class="monitor panel">
+      <div class="screen"><img id="shot" src="./DYNX audio visualizer_ guide and modes_files/orbital.webp" width="1280" height="720" alt="Orbital spectrum mode reacting to a test track"></div>
+      <div class="transport">
+        <button type="button" class="step" id="prev" aria-label="Previous mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+        <p id="count">1 of 25</p>
+        <button type="button" class="step" id="next" aria-label="Next mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+        <a class="btn" id="open" href="https://agent-6b2baaaf6ae3a--whimsical-gingersnap-fd3851.netlify.app/?mode=orbital">Open this mode</a>
+      </div>
+      <div class="about-mode">
+        <div aria-live="polite">
+          <h3 id="name">Orbital spectrum</h3>
+          <p id="cat" class="cat" data-cat="spectral">Spectral &amp; metering</p>
+          <p id="desc">Frequency spikes ring a core that swells with the bass. Each kick sends out a ripple.</p>
+        </div>
+        <div>
+          <h4 id="sig-h">Reacts to</h4>
+          <ul id="signals" aria-labelledby="sig-h"><li class="on">Full spectrum</li><li class="" aria-hidden="true">Waveform</li><li class="" aria-hidden="true">Sub</li><li class="on">Bass</li><li class="on">Mids</li><li class="on">Highs</li><li class="on">Beats</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="bin panel">
+      <div class="filters" role="group" aria-label="Filter modes by type" id="filters"><button type="button" data-filter="" aria-pressed="true">All</button><button type="button" data-filter="spectral" data-cat="spectral" aria-pressed="false">Spectral</button><button type="button" data-filter="scope" data-cat="scope" aria-pressed="false">Scopes</button><button type="button" data-filter="particles" data-cat="particles" aria-pressed="false">Particles</button><button type="button" data-filter="geometric" data-cat="geometric" aria-pressed="false">Geometric</button><button type="button" data-filter="social" data-cat="social" aria-pressed="false">Social</button></div>
+      <div class="clips" id="clips" role="radiogroup" aria-label="Choose a mode to preview"><label class="clip" data-cat="spectral"><input type="radio" name="mode" value="0" checked="">
+   <img src="./DYNX audio visualizer_ guide and modes_files/orbital-s.webp" width="320" height="180" alt=""><span>Orbital spectrum</span></label><label class="clip" data-cat="spectral"><input type="radio" name="mode" value="1">
+   <img src="./DYNX audio visualizer_ guide and modes_files/bars-s.webp" width="320" height="180" alt=""><span>Dual symmetry bars</span></label><label class="clip" data-cat="spectral"><input type="radio" name="mode" value="2">
+   <img src="./DYNX audio visualizer_ guide and modes_files/ringfall-s.webp" width="320" height="180" alt=""><span>Circular waterfall</span></label><label class="clip" data-cat="spectral"><input type="radio" name="mode" value="3">
+   <img src="./DYNX audio visualizer_ guide and modes_files/horizon-s.webp" width="320" height="180" alt=""><span>Horizon waterfall</span></label><label class="clip" data-cat="scope"><input type="radio" name="mode" value="4">
+   <img src="./DYNX audio visualizer_ guide and modes_files/terrain-s.webp" width="320" height="180" alt=""><span>Waveform terrain</span></label><label class="clip" data-cat="scope"><input type="radio" name="mode" value="5">
+   <img src="./DYNX audio visualizer_ guide and modes_files/lissa-s.webp" width="320" height="180" alt=""><span>XY Lissajous scope</span></label><label class="clip" data-cat="scope"><input type="radio" name="mode" value="6">
+   <img src="./DYNX audio visualizer_ guide and modes_files/spiro-s.webp" width="320" height="180" alt=""><span>Harmonic spirograph</span></label><label class="clip" data-cat="scope"><input type="radio" name="mode" value="7">
+   <img src="./DYNX audio visualizer_ guide and modes_files/strings-s.webp" width="320" height="180" alt=""><span>String matrix</span></label><label class="clip" data-cat="particles"><input type="radio" name="mode" value="8">
+   <img src="./DYNX audio visualizer_ guide and modes_files/nebula-s.webp" width="320" height="180" alt=""><span>Particle nebula</span></label><label class="clip" data-cat="particles"><input type="radio" name="mode" value="9">
+   <img src="./DYNX audio visualizer_ guide and modes_files/warp-s.webp" width="320" height="180" alt=""><span>Starfield warp</span></label><label class="clip" data-cat="particles"><input type="radio" name="mode" value="10">
+   <img src="./DYNX audio visualizer_ guide and modes_files/boids-s.webp" width="320" height="180" alt=""><span>Boids swarm</span></label><label class="clip" data-cat="geometric"><input type="radio" name="mode" value="11">
+   <img src="./DYNX audio visualizer_ guide and modes_files/kaleido-s.webp" width="320" height="180" alt=""><span>Sacred kaleidoscope</span></label><label class="clip" data-cat="geometric"><input type="radio" name="mode" value="12">
+   <img src="./DYNX audio visualizer_ guide and modes_files/tunnel-s.webp" width="320" height="180" alt=""><span>Audio tunnel grid</span></label><label class="clip" data-cat="geometric"><input type="radio" name="mode" value="13">
+   <img src="./DYNX audio visualizer_ guide and modes_files/vinyl-s.webp" width="320" height="180" alt=""><span>Vinyl turntable studio</span></label><label class="clip" data-cat="geometric"><input type="radio" name="mode" value="14">
+   <img src="./DYNX audio visualizer_ guide and modes_files/plasma-s.webp" width="320" height="180" alt=""><span>Shader plasma</span></label><label class="clip" data-cat="social"><input type="radio" name="mode" value="15">
+   <img src="./DYNX audio visualizer_ guide and modes_files/cyber-s.webp" width="320" height="180" alt=""><span>Cyberpunk glow</span></label><label class="clip" data-cat="social"><input type="radio" name="mode" value="16">
+   <img src="./DYNX audio visualizer_ guide and modes_files/vapor-s.webp" width="320" height="180" alt=""><span>Vaporwave sunset</span></label><label class="clip" data-cat="social"><input type="radio" name="mode" value="17">
+   <img src="./DYNX audio visualizer_ guide and modes_files/retro-s.webp" width="320" height="180" alt=""><span>Retro synthwave</span></label><label class="clip" data-cat="social"><input type="radio" name="mode" value="18">
+   <img src="./DYNX audio visualizer_ guide and modes_files/kinetic-s.webp" width="320" height="180" alt=""><span>Kinetic typography</span></label><label class="clip" data-cat="social"><input type="radio" name="mode" value="19">
+   <img src="./DYNX audio visualizer_ guide and modes_files/vhs-s.webp" width="320" height="180" alt=""><span>VHS / CRT glitch</span></label><label class="clip" data-cat="social"><input type="radio" name="mode" value="20">
+   <img src="./DYNX audio visualizer_ guide and modes_files/liquid-s.webp" width="320" height="180" alt=""><span>Liquid blob</span></label><label class="clip" data-cat="social"><input type="radio" name="mode" value="21">
+   <img src="./DYNX audio visualizer_ guide and modes_files/sunset-s.webp" width="320" height="180" alt=""><span>Synthwave sunset</span></label><label class="clip" data-cat="social"><input type="radio" name="mode" value="22">
+   <img src="./DYNX audio visualizer_ guide and modes_files/album-s.webp" width="320" height="180" alt=""><span>Album-art pulse</span></label><label class="clip" data-cat="social"><input type="radio" name="mode" value="23">
+   <img src="./DYNX audio visualizer_ guide and modes_files/pills-s.webp" width="320" height="180" alt=""><span>Capsule waveform</span></label><label class="clip" data-cat="social"><input type="radio" name="mode" value="24">
+   <img src="./DYNX audio visualizer_ guide and modes_files/drop-s.webp" width="320" height="180" alt=""><span>Beat-drop shockwave</span></label></div>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="steps-h">
+    <h2 id="steps-h">How to use it</h2>
+    <ol class="steps">
+      <li><h3>Add sound</h3><p>Press <b>Open file</b>, or drop MP3, WAV, OGG or FLAC files on the screen. Add several and they play in order.</p><p>To use live sound, press <b>Microphone</b> and allow access.</p></li>
+      <li><h3>Pick a mode</h3><p>Press <b>Modes</b> to search the list, or use <kbd>←</kbd> and <kbd>→</kbd> to flick through.</p><p>Tap the star on a mode to pin it under the toolbar.</p></li>
+      <li><h3>Set the look</h3><p>Open <b>Settings</b> while music plays, so you see each change as you make it. Start with Palette and Motion blur.</p></li>
+      <li><h3>Go fullscreen</h3><p>Press <kbd>F</kbd>. The controls fade after three seconds. Move the mouse or tap to bring them back.</p></li>
+      <li><h3>Record it</h3><p>In Settings, press <b>Record WebM</b>, then <b>Stop recording</b> when you’re done. You get the picture and sound without the controls.</p></li>
+    </ol>
+  </section>
+
+  <section id="settings" aria-labelledby="settings-h">
+    <h2 id="settings-h">Settings</h2>
+    <div class="inspector">
+      <div class="panel tables">
+        <table>
+          <caption>Colour and motion</caption>
+          <thead><tr><th scope="col">Control</th><th scope="col">What it does</th><th scope="col">Starts at</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Palette</th><td>Changes the colours. Vaporwave sunset, Retro synthwave and VHS / CRT glitch keep their own.</td><td>Cyber neon</td></tr>
+            <tr><th scope="row">Accent</th><td>Swaps the middle colour of the palette for one you choose. Reset puts it back.</td><td>From palette</td></tr>
+            <tr><th scope="row">Motion blur</th><td>Sets how long trails stay on screen. Higher means longer trails.</td><td>0.35</td></tr>
+            <tr><th scope="row">Kaleidoscope symmetry</th><td>Sets the number of mirrored slices in Sacred kaleidoscope.</td><td>8</td></tr>
+            <tr><th scope="row">Low power</th><td>Draws fewer pixels and simplifies the control bars. Use it on slow devices.</td><td>Off</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Sound response</caption>
+          <thead><tr><th scope="col">Control</th><th scope="col">What it does</th><th scope="col">Starts at</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Smoothing</th><td>Low looks sharp and twitchy. High looks soft and slow.</td><td>0.8</td></tr>
+            <tr><th scope="row">FFT size</th><td>Higher shows finer pitch detail. Lower reacts faster.</td><td>2048</td></tr>
+            <tr><th scope="row">Scale</th><td>Log gives bass more room on screen. Linear spreads every frequency evenly.</td><td>Log</td></tr>
+            <tr><th scope="row">Gain boost</th><td>Makes quiet audio up to four times stronger. It also makes it louder. Set it after your audio is loaded.</td><td>1</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Cover art and text</caption>
+          <thead><tr><th scope="col">Control</th><th scope="col">What it does</th><th scope="col">Starts at</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Cover art</th><td>Adds your own image to any mode. Album-art pulse uses it as the centre square.</td><td>None</td></tr>
+            <tr><th scope="row">Art style</th><td>Shows the image as a blurred backdrop, centre cover, corner cover, spinning vinyl, or backdrop with corner cover.</td><td>Off</td></tr>
+            <tr><th scope="row">Art amount</th><td>Sets the strength of the backdrop, or the size of the centre cover and vinyl.</td><td>0.35</td></tr>
+            <tr><th scope="row">Kinetic text</th><td>Sets the word shown in Kinetic typography, up to 24 characters.</td><td>DYNX</td></tr>
+            <tr><th scope="row">Kinetic font</th><td>Changes the font of that word. There are 20 to choose from.</td><td>Helvetica</td></tr>
+            <tr><th scope="row">HUD font</th><td>Changes the font of the controls.</td><td>System</td></tr>
+            <tr><th scope="row">Load font file</th><td>Uses your own TTF, OTF, WOFF or WOFF2 for both the word and the controls.</td><td>None</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Pinned modes are remembered on this device. Everything else resets when you reload.</p>
+      </div>
+      <div class="panel palettes">
+        <h3>The nine palettes</h3>
+        <ul id="palettes"><li><i style="background:linear-gradient(90deg,#0a1030,#19e3ff,#ff2bd6)"></i>Cyber neon</li><li><i style="background:linear-gradient(90deg,#1c0c00,#ffa51f,#fff1b8)"></i>Solar amber</li><li><i style="background:linear-gradient(90deg,#101014,#8c93a1,#ffffff)"></i>Monochrome studio</li><li><i style="background:linear-gradient(90deg,#04161c,#2bffb0,#8a5cff)"></i>Aurora</li><li><i style="background:linear-gradient(90deg,#1d0640,#ff3d8b,#ffd23f)"></i>Synthwave sunset</li><li><i style="background:linear-gradient(90deg,#0d0221,#ff006e,#8338ec)"></i>Neon Tokyo</li><li><i style="background:linear-gradient(90deg,#000814,#0077b6,#90e0ef)"></i>Midnight Ocean</li><li><i style="background:linear-gradient(90deg,#1a0000,#ff6b35,#f7c59f)"></i>Sunset Glow</li><li><i style="background:linear-gradient(90deg,#0d0221,#7209b7,#f72585)"></i>Cosmic Dust</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="pair" id="keys">
+    <div>
+      <h2>Shortcuts</h2>
+      <dl class="keys">
+        <div><dt><kbd>Space</kbd></dt><dd>Play or pause. With the mic on, it mutes and unmutes.</dd></div>
+        <div><dt><kbd>F</kbd></dt><dd>Fullscreen on or off</dd></div>
+        <div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Previous or next mode</dd></div>
+        <div><dt><kbd>1</kbd> to <kbd>0</kbd></dt><dd>Jump to one of the first ten modes</dd></div>
+      </dl>
+      <ol class="numbers" id="numbers" aria-label="Number key for each mode"><li><kbd>1</kbd> Orbital spectrum</li><li><kbd>2</kbd> Dual symmetry bars</li><li><kbd>3</kbd> Circular waterfall</li><li><kbd>4</kbd> Horizon waterfall</li><li><kbd>5</kbd> Waveform terrain</li><li><kbd>6</kbd> XY Lissajous scope</li><li><kbd>7</kbd> Harmonic spirograph</li><li><kbd>8</kbd> String matrix</li><li><kbd>9</kbd> Particle nebula</li><li><kbd>0</kbd> Starfield warp</li></ol>
+    </div>
+    <div>
+      <h2>Reading the bottom bar</h2>
+      <img class="readout" src="./DYNX audio visualizer_ guide and modes_files/readout.webp" width="557" height="56" alt="Four level meters followed by 60 fps, bpm 120, key C, centroid 0.2k">
+      <dl class="terms">
+        <div><dt>Meters</dt><dd>Sub, bass, mid and high levels, left to right</dd></div>
+        <div><dt>fps</dt><dd>Frames drawn per second. If it stays under 50, the picture gets softer to keep up.</dd></div>
+        <div><dt>bpm</dt><dd>A rough tempo guess. Don’t rely on it for beat-matching.</dd></div>
+        <div><dt>key</dt><dd>A rough guess at the key. A small m means minor.</dd></div>
+        <div><dt>centroid</dt><dd>How bright the sound is, in kHz. Higher is brighter.</dd></div>
+      </dl>
+      <p class="dim">Small screens hide the numbers and the volume slider to save space.</p>
+    </div>
+  </section>
+
+  <section id="fixes" aria-labelledby="fixes-h">
+    <h2 id="fixes-h">If something goes wrong</h2>
+    <dl class="fixes">
+      <div><dt>The mic won’t start</dt><dd>Allow the microphone for this site in your browser settings, then press Microphone again.</dd></div>
+      <div><dt>A file won’t play</dt><dd>Your browser can’t read that format. Convert it to MP3 or WAV and try again.</dd></div>
+      <div><dt>It looks slow or blurry</dt><dd>Turn on Low power, close other tabs, or make the window smaller.</dd></div>
+      <div><dt>The video won’t import</dt><dd>Recordings are WebM files. If your editing app doesn’t accept them, convert to MP4 first.</dd></div>
+      <div><dt>The recording is the wrong shape</dt><dd>The video matches your window. Resize it before you record, or go fullscreen for a full-screen clip.</dd></div>
+      <div><dt>There’s no waveform on the seek bar</dt><dd>Files over 40 MB show a plain bar to save memory. They still play as normal.</dd></div>
+    </dl>
+  </section>
+
+  <section class="dynx" id="dynx" aria-labelledby="dynx-h">
+    <img src="./DYNX audio visualizer_ guide and modes_files/kinetic.webp" width="1280" height="720" loading="lazy" alt="The word DYNX in large magenta letters above a row of spectrum bars, drawn by the visualizer">
+    <div class="bio">
+      <h2 id="dynx-h">Made by DYNX</h2>
+      <p>DYNX is an editor and the author of this visualizer. Follow him to see his work.</p>
+      <ul>
+        <li><a href="https://www.instagram.com/dynx.visuals/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.500"></rect><circle cx="12" cy="12" r="3.600"></circle><path d="M16.600 7.400h.01"></path></svg><span><b>Instagram</b> @dynx.visuals</span></a></li>
+        <li><a href="https://www.youtube.com/@DB_DYNASTY_Official" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.500"></rect><path d="M10.500 9.500v5l4-2.500z"></path></svg><span><b>YouTube</b> @DB_DYNASTY_Official</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<script src="./DYNX audio visualizer_ guide and modes_files/app.js.download"></script>
+
+
+<script async="" src="./DYNX audio visualizer_ guide and modes_files/ar" data-netlify-deploy-id="6b2bac71afc07acdf5e0e14d" data-netlify-site-id="9cae696b-a57b-4a3d-a306-e47ac46e156c" data-agent-runner-id="6b2baaaf6ae3ac707111679e"></script>
+<script async="" src="./DYNX audio visualizer_ guide and modes_files/hud" data-nf-variant="owner-private" data-netlify-site-id="9cae696b-a57b-4a3d-a306-e47ac46e156c" data-app-host="app.netlify.com"></script>
+<iframe id="nl-hud-frame" title="Netlify" style="position: fixed; bottom: 0px; right: 0px; border: 0px; margin: 0px; padding: 0px; background: none; color-scheme: dark; z-index: 2147483645; width: 26px; height: 26px; clip-path: path(&quot;M 0 0 Z&quot;);" data-nl-ready="1" src="./DYNX audio visualizer_ guide and modes_files/saved_resource.html"></iframe></body></html>
